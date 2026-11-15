@@ -1,0 +1,38 @@
+chapter,ja,en,wrong_en_1,wrong_en_2,wrong_en_3,wrong_ja_1,wrong_ja_2,wrong_ja_3
+7,点群,point cloud,voxel grid,mesh,depth map,ボクセル格子,メッシュ,深度画像
+7,並び替え,permutation,combination,transposition,rotation,組み合わせ,転置,回転
+7,集合トランスフォーマー,set transformer,point transformer,graph transformer,deep sets,点群トランスフォーマー,グラフトランスフォーマー,ディープセット
+7,注意機構,attention mechanism,gating mechanism,memory network,skip connection,ゲート機構,記憶ネットワーク,スキップ接続
+7,注意,attention,memory,gate,saliency,記憶,ゲート,顕著性
+7,ソース,source,sink,query,context,シンク,クエリ,文脈
+7,ターゲット,target,source,query,context,ソース,クエリ,文脈
+7,ソース・ターゲット注意,source-to-target attention,target-to-source attention,source-to-source attention,target-to-target attention,ターゲット・ソース注意,ソース・ソース注意,ターゲット・ターゲット注意
+7,自己注意,self attention,cross attention,global attention,self supervision,相互注意,大域注意,自己教師あり学習
+7,乗算的注意,multiplicative attention,additive attention,multi-head attention,multiplicative gating,加算的注意,マルチヘッド注意,乗算的ゲート
+7,加算的注意,additive attention,multiplicative attention,multi-head attention,additive smoothing,乗算的注意,マルチヘッド注意,加算的平滑化
+7,内容に基づく注意,content-based attention,location-based attention,context-based attention,content-based filtering,位置に基づく注意,文脈に基づく注意,内容に基づくフィルタリング
+7,位置に基づく注意,location-based attention,content-based attention,distance-based attention,hard attention,内容に基づく注意,距離に基づく注意,ハード注意
+7,圧縮・励起,squeeze-excitation,squeeze-inhibition,expansion-excitation,squeeze-normalization,圧縮・抑制,拡張・励起,圧縮・正規化
+7,トランスフォーマー,transformer,encoder,decoder,recurrent network,エンコーダー,デコーダー,リカレントネットワーク
+7,トークン,token,type,embedding,vocabulary,タイプ,埋め込み,語彙
+7,マルチヘッド注意,multi-head attention,multi-layer attention,single-head attention,multi-task attention,多層注意,単一ヘッド注意,マルチタスク注意
+7,キー,key,query,value,weight,クエリ,値,重み
+7,値,value,key,query,output,キー,クエリ,出力
+7,位置符号化,positional encoding,one-hot encoding,word embedding,attention masking,ワンホット符号化,単語埋め込み,注意マスク
+7,ViT,vision transformer,video transformer,swin transformer,convolutional network,ViViT,DeiT,ResNet
+7,知識ベース,knowledge base,knowledge graph,database,ontology,知識グラフ,データベース,オントロジー
+7,グラフニューラルネットワーク,graph neural network,recurrent neural network,convolutional neural network,graph database,再帰型ニューラルネットワーク,畳み込みニューラルネットワーク,グラフデータベース
+7,集約,aggregate,combine,update,sample,結合,更新,サンプリング
+7,結合,combine,aggregate,update,propagate,集約,更新,伝播
+7,ノードの埋め込み,embedding,feature,centrality,label,ノードの特徴,ノードの中心性,ノードのラベル
+7,グラフ畳み込みネットワーク,graph convolutional network,graph attention network,graph isomorphism network,convolutional neural network,グラフ注意ネットワーク,グラフ同形ネットワーク,畳み込みニューラルネットワーク
+7,グラフ注意ネットワーク,graph attention network,graph convolutional network,graph isomorphism network,graph transformer,グラフ畳み込みネットワーク,グラフ同形ネットワーク,グラフトランスフォーマー
+7,グラフ同形ネットワーク,graph isomorphism network,graph convolutional network,graph attention network,graph autoencoder,グラフ畳み込みネットワーク,グラフ注意ネットワーク,グラフ自己符号化器
+7,ノードのクラス分類,node classification,graph classification,link prediction,node clustering,グラフのクラス分類,接続予測,ノードのクラスタリング
+7,コミュニティ検出,community detection,anomaly detection,link prediction,graph classification,異常検知,接続予測,グラフのクラス分類
+7,グラフのクラス分類,graph classification,node classification,graph regression,graph generation,ノードのクラス分類,グラフ回帰,グラフ生成
+7,接続予測,link prediction,node classification,community detection,link analysis,ノードのクラス分類,コミュニティ検出,リンク解析
+7,グラフ自己符号化器,graph autoencoder,variational autoencoder,denoising autoencoder,graph convolutional network,変分自己符号化器,ノイズ除去自己符号化器,グラフ畳み込みネットワーク
+7,2部グラフ,bipartite graph,complete graph,directed graph,tripartite graph,完全グラフ,有向グラフ,3部グラフ
+7,評価,rating,ranking,review,recommendation,順位,レビュー,推薦
+7,統計的関係学習,statistical relational learning,statistical inference,relational database,inductive logic programming,統計的推論,リレーショナルデータベース,帰納論理プログラミング
