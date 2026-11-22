@@ -1,0 +1,19 @@
+chapter,ja,en,wrong_en_1,wrong_en_2,wrong_en_3,wrong_ja_1,wrong_ja_2,wrong_ja_3
+9,可視化,visualization,virtualization,vectorization,interpretation,仮想化,ベクトル化,解釈
+9,影響関数,influence function,activation function,loss function,sensitivity function,活性化関数,損失関数,感度関数
+9,反事実,counterfactual,counterexample,contrastive,counterintuitive,反例,対照的,仮説
+9,感度,sensitivity,specificity,saliency,selectivity,特異度,顕著性,選択性
+9,積分勾配,integrated gradients,integral gradients,guided gradients,smoothed gradients,誘導勾配,平滑化勾配,勾配積分
+9,正則化を行うか,meaningful perturbation,meaningful regularization,minimal perturbation,adversarial perturbation,摂動を加えるか,正規化を行うか,最適化を行うか
+9,クラス活性マッピング,class activation mapping,class attention mapping,channel activation mapping,class activation matrix,クラス注意マッピング,チャネル活性マッピング,クラス活性行列
+9,構造をもつネットワーク,network-in-network,nested network,network-on-network,network-to-network,入れ子ネットワーク,階層ネットワーク,残差ネットワーク
+9,寄与度,attribution,attention,saliency,activation,注意度,顕著性,活性度
+9,LIME,Local Interpretable Model-agnostic Explanation,Local Interpretable Model-specific Explanation,Local Interpretable Model-agnostic Estimation,Global Interpretable Model-agnostic Explanation,SHAP,LRP,CAM
+9,シャープレー値,Shapley value,Sharpe ratio,Shapley kernel,Shannon value,シャープ比,シャノン値,シャープレーカーネル
+9,LRP,layer-wise relevance propagation,layer-wise relevance perturbation,layer-wise recurrent propagation,layer-wise relevance projection,LIME,DTD,ROAR
+9,DTD,deep Taylor decomposition,deep tensor decomposition,deep Taylor distillation,deep Tucker decomposition,LRP,DTW,DBN
+9,削除,deletion,insertion,detection,deflection,挿入,検出,置換
+9,挿入,insertion,deletion,inversion,injection,削除,反転,注入
+9,サニティ,sanity,sanitization,sanctity,validity,無害化,神聖さ,妥当性
+9,ROAR,RemOve And Retrain,Remove And Retain,Replace And Retrain,Remove And Reconstruct,ROC,RAM,RoI
+9,集団符号化,population coding,sparse coding,group coding,population decoding,スパース符号化,集団復号,個体符号化

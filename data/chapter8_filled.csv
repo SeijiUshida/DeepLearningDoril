@@ -1,0 +1,23 @@
+chapter,ja,en,wrong_en_1,wrong_en_2,wrong_en_3,wrong_ja_1,wrong_ja_2,wrong_ja_3
+8,偶然性による不確かさ,aleatoric uncertainty,epistemic uncertainty,approximation uncertainty,model uncertainty,知識の欠如による不確かさ,近似由来の不確かさ,モデル由来の不確かさ
+8,知識の欠如による不確かさ,epistemic uncertainty,aleatoric uncertainty,model uncertainty,predictive uncertainty,偶然性による不確かさ,モデル由来の不確かさ,予測の不確かさ
+8,不均一,heteroskedastic,homoskedastic,heterogeneous,nonstationary,均一,非定常,不均衡
+8,近似由来の不確かさ,approximation uncertainty,model uncertainty,estimation uncertainty,approximation error,モデル由来の不確かさ,推定由来の不確かさ,近似誤差
+8,モデル由来の不確かさ,model uncertainty,approximation uncertainty,epistemic uncertainty,parameter uncertainty,近似由来の不確かさ,知識の欠如による不確かさ,パラメータ由来の不確かさ
+8,ベイジアンニューラルネットワーク,Bayesian neural network,Bayesian network,Bayesian optimization,Bayesian inference,ベイジアンネットワーク,ベイズ最適化,ベイズ推論
+8,確信度,confidence,likelihood,probability,confidence interval,尤度,確率,信頼区間
+8,期待校正誤差,expected calibration error,maximum calibration error,expected calibration loss,expected classification error,最大校正誤差,期待校正損失,期待分類誤差
+8,温度スケーリング,temperature scaling,Platt scaling,feature scaling,label smoothing,プラットスケーリング,特徴量スケーリング,ラベルスムージング
+8,校正,calibration,normalization,regularization,validation,正規化,正則化,検証
+8,変動比,variation ratio,variance ratio,coefficient of variation,predictive entropy,分散比,変動係数,予測エントロピー
+8,分布外,out-of-distribution,in-distribution,out-of-domain,out-of-sample,分布内,ドメイン外,標本外
+8,分布内,in-distribution,out-of-distribution,in-domain,in-sample,分布外,ドメイン内,標本内
+8,敵対的事例,adversarial example,adversarial attack,adversarial training,adversarial perturbation,敵対的攻撃,敵対的学習,敵対的摂動
+8,ホワイトボックス攻撃,white-box attack,black-box attack,gray-box attack,white-box defense,ブラックボックス攻撃,グレーボックス攻撃,ホワイトボックス防御
+8,FGSM,fast gradient sign method,fast gradient descent method,fast gradient scaling method,fast Gaussian sign method,FGDM,FSGM,PGD
+8,反復的FGSM,iterative FGSM,randomized FGSM,targeted FGSM,momentum FGSM,ランダム化FGSM,標的型FGSM,モーメンタムFGSM
+8,射影勾配降下法,projected gradient descent,stochastic gradient descent,proximal gradient descent,conjugate gradient descent,確率的勾配降下法,近接勾配降下法,共役勾配降下法
+8,ブラックボックス攻撃,black-box attack,white-box attack,gray-box attack,black-box defense,ホワイトボックス攻撃,グレーボックス攻撃,ブラックボックス防御
+8,敵対的学習,adversarial training,adversarial attack,adversarial testing,adversarial validation,敵対的攻撃,敵対的テスト,敵対的検証
+8,ニューロン網羅率,neuron coverage,statement coverage,branch coverage,neuron activation,命令網羅率,分岐網羅率,ニューロン活性率
+8,命令網羅率,statement coverage,neuron coverage,branch coverage,condition coverage,ニューロン網羅率,分岐網羅率,条件網羅率
