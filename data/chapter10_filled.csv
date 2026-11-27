@@ -1,0 +1,41 @@
+chapter,ja,en,wrong_en_1,wrong_en_2,wrong_en_3,wrong_ja_1,wrong_ja_2,wrong_ja_3
+10,距離計量学習,distance metric learning,similarity learning,representation learning,manifold learning,類似度学習,表現学習,多様体学習
+10,開クラス集合の分類,open set classification,closed set classification,one-class classification,zero-shot classification,閉クラス集合の分類,1クラス分類,ゼロショット分類
+10,類似度学習,similarity learning,distance metric learning,representation learning,learning to rank,距離計量学習,表現学習,ランク学習
+10,対照損失,contrastive loss,triplet loss,center loss,hinge loss,3つ組損失,ヒンジ損失,中心損失
+10,3つ組損失,triplet loss,contrastive loss,quadruplet loss,pairwise loss,対照損失,4つ組損失,ペアワイズ損失
+10,コサイン類似度,cosine similarity,Euclidean distance,cosine distance,Jaccard similarity,ユークリッド距離,コサイン距離,ジャッカード係数
+10,事例集合学習,multiple instance learning,multi-task learning,multi-label learning,multi-view learning,マルチタスク学習,マルチラベル学習,マルチビュー学習
+10,事例,instance,sample,bag,feature,標本,バッグ,特徴量
+10,ラベル平滑化,label smoothing,label propagation,Laplace smoothing,label encoding,ラベル伝播,ラプラス平滑化,ラベル符号化
+10,前進,forward,backward,feedforward,recurrent,後退,逆伝播,転送
+10,平均絶対誤差,mean absolute error,mean squared error,root mean squared error,median absolute error,平均二乗誤差,二乗平均平方根誤差,中央絶対誤差
+10,一般化交差エントロピー,generalized cross entropy,symmetric cross entropy,binary cross entropy,weighted cross entropy,対称交差エントロピー,二値交差エントロピー,重み付き交差エントロピー
+10,対称交差エントロピー,symmetric cross entropy,generalized cross entropy,asymmetric cross entropy,categorical cross entropy,一般化交差エントロピー,非対称交差エントロピー,カテゴリカル交差エントロピー
+10,クラス均衡化損失,class-balanced loss,class-weighted loss,focal loss,class-conditional loss,クラス重み付き損失,局在損失,クラス条件付き損失
+10,局在損失,focal loss,localization loss,class-balanced loss,hinge loss,位置推定損失,クラス均衡化損失,ヒンジ損失
+10,継続学習,continual learning,incremental learning,lifelong learning,continuous learning,追加学習,生涯学習,連続学習
+10,追加学習,incremental learning,continual learning,lifelong learning,online learning,継続学習,生涯学習,オンライン学習
+10,生涯学習,lifelong learning,continual learning,incremental learning,lifetime learning,継続学習,追加学習,長期学習
+10,追加学習,incremental learning,continual learning,transfer learning,fine-tuning,継続学習,転移学習,ファインチューニング
+10,破壊的忘却,catastrophic forgetting,destructive forgetting,gradual forgetting,negative transfer,負の転移,段階的忘却,勾配消失
+10,EWC,elastic weight consolidation,elastic weight constraint,episodic weight consolidation,efficient weight compression,LwF,GEM,SI
+10,再生,replay,rehearsal,repetition,retraining,復唱,反復,再学習
+10,復唱,rehearsal,replay,repetition,recall,再生,反復,想起
+10,LwF,Learning without Forgetting,Learning with Forgetting,Learning without Memorizing,Learning without Fine-tuning,EWC,GEM,iCaRL
+10,GEM,gradient episodic memory,generative episodic memory,gradient exemplar memory,global episodic memory,EWC,LwF,iCaRL
+10,知識蒸留,knowledge distillation,knowledge transfer,knowledge extraction,model compression,知識転移,知識抽出,モデル圧縮
+10,生徒・教師学習,student-teacher learning,mutual learning,teacher forcing,imitation learning,相互学習,教師強制,模倣学習
+10,生まれ変わった,born-again,newborn,self-distilled,retrained,新しく生まれた,自己蒸留された,再学習した
+10,相互学習,mutual learning,collaborative learning,co-training,student-teacher learning,協調学習,コトレーニング,生徒・教師学習
+10,枝刈り,pruning,clipping,pooling,dropout,クリッピング,プーリング,ドロップアウト
+10,非構造的,unstructured,unsupervised,unconstrained,semi-structured,教師なし,制約なし,半構造的
+10,構造的,structured,unstructured,sparse,hierarchical,非構造的,疎な,階層的
+10,分離可能,separable,orthogonal,divisible,independent,独立した,分割可能,直交する
+10,宝くじ仮説,lottery ticket hypothesis,winning ticket hypothesis,lucky ticket hypothesis,lottery ticket theorem,当たりくじ仮説,福引仮説,宝くじ定理
+10,当たりくじ,winning ticket,lottery ticket,losing ticket,lucky ticket,宝くじ,外れくじ,福引券
+10,巻き戻し,rewind,reset,fine-tune,freeze,初期化,微調整,凍結
+10,ストレートスルー推定器,straight through estimator,pass through estimator,stochastic gradient estimator,maximum likelihood estimator,パススルー推定器,確率的勾配推定器,最尤推定器
+10,BNN,binarized neural network,Bayesian neural network,bidirectional neural network,ternary neural network,CNN,RNN,DNN
+10,ネットワーク構造探索,neural architecture search,hyperparameter optimization,neural network pruning,neural network design,ハイパーパラメータ最適化,ネットワーク枝刈り,ネットワーク設計
+10,有向非循環グラフ,directed acyclic graph,directed cyclic graph,undirected acyclic graph,directed bipartite graph,有向循環グラフ,無向非循環グラフ,有向二部グラフ
