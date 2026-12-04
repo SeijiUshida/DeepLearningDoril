@@ -17,7 +17,6 @@ chapter,ja,en,wrong_en_1,wrong_en_2,wrong_en_3,wrong_ja_1,wrong_ja_2,wrong_ja_3
 10,継続学習,continual learning,incremental learning,lifelong learning,continuous learning,追加学習,生涯学習,連続学習
 10,追加学習,incremental learning,continual learning,lifelong learning,online learning,継続学習,生涯学習,オンライン学習
 10,生涯学習,lifelong learning,continual learning,incremental learning,lifetime learning,継続学習,追加学習,長期学習
-10,追加学習,incremental learning,continual learning,transfer learning,fine-tuning,継続学習,転移学習,ファインチューニング
 10,破壊的忘却,catastrophic forgetting,destructive forgetting,gradual forgetting,negative transfer,負の転移,段階的忘却,勾配消失
 10,EWC,elastic weight consolidation,elastic weight constraint,episodic weight consolidation,efficient weight compression,LwF,GEM,SI
 10,再生,replay,rehearsal,repetition,retraining,復唱,反復,再学習
