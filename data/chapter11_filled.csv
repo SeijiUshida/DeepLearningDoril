@@ -1,0 +1,49 @@
+chapter,ja,en,wrong_en_1,wrong_en_2,wrong_en_3,wrong_ja_1,wrong_ja_2,wrong_ja_3
+11,データ拡張,data augmentation,data normalization,feature extraction,data cleaning,データ正規化,特徴抽出,データクレンジング
+11,カットアウト,cutout,cutmix,dropout,random cropping,カットミックス,ドロップアウト,ランダムクロップ
+11,ランダム消去,random erasing,random cropping,random flipping,cutmix,ランダムクロップ,ランダム反転,カットミックス
+11,言い換え,paraphrase,summarization,back translation,machine translation,要約,逆翻訳,機械翻訳
+11,ミックスアップ,mixup,cutmix,label smoothing,ensembling,カットミックス,ラベル平滑化,アンサンブル
+11,転移学習,transfer learning,multi-task learning,continual learning,meta-learning,マルチタスク学習,継続学習,メタ学習
+11,事前学習,pretraining,fine-tuning,pretext task,transfer learning,ファインチューニング,プレテキストタスク,転移学習
+11,下流タスク,downstream task,upstream task,pretext task,auxiliary task,上流タスク,プレテキストタスク,補助タスク
+11,ファインチューニング,fine-tuning,pretraining,hyperparameter tuning,feature extraction,事前学習,ハイパーパラメータ調整,特徴抽出
+11,事前学習済み,pre-trained,fine-tuned,pre-processed,transferred,ファインチューニング済み,前処理済み,転移済み
+11,詳細分析,fine-grained recognition,image classification,semantic segmentation,scene recognition,画像分類,意味的領域分割,シーン認識
+11,物体検出,object detection,image classification,instance segmentation,object tracking,画像分類,インスタンス分割,物体追跡
+11,単眼深度推定,monocular depth estimation,stereo depth estimation,optical flow estimation,surface normal estimation,ステレオ深度推定,オプティカルフロー推定,表面法線推定
+11,分布外,out-of-distribution,in-distribution,out-of-sample,outlier,分布内,サンプル外,外れ値
+11,半教師あり学習,semi-supervised learning,self-supervised learning,unsupervised learning,weakly supervised learning,自己教師学習,教師なし学習,弱教師あり学習
+11,一致性正則化,consistency regularization,entropy minimization,pseudo label,weight decay,エントロピー最小化,疑似ラベル,重み減衰
+11,疑似ラベル,pseudo label,soft label,noisy label,label smoothing,ソフトラベル,ノイズラベル,ラベル平滑化
+11,エントロピー最小化,entropy minimization,cross-entropy minimization,mutual information maximization,consistency regularization,交差エントロピー最小化,相互情報量最大化,一致性正則化
+11,仮想敵対的学習,virtual adversarial training,adversarial training,temporal ensembling,generative adversarial network,敵対的学習,時間アンサンブル,敵対的生成ネットワーク
+11,時間アンサンブル,temporal ensembling,mean teacher,snapshot ensembling,bagging,平均教師,スナップショットアンサンブル,バギング
+11,平均教師,mean teacher,temporal ensembling,knowledge distillation,self-training,時間アンサンブル,知識蒸留,自己訓練
+11,自己訓練,self-training,co-training,self-supervised learning,knowledge distillation,共訓練,自己教師学習,知識蒸留
+11,エントロピー最小化,entropy minimization,cross-entropy minimization,mutual information maximization,consistency regularization,交差エントロピー最小化,相互情報量最大化,一致性正則化
+11,自己教師学習,self-supervised learning,semi-supervised learning,unsupervised learning,self-training,半教師あり学習,教師なし学習,自己訓練
+11,プレテキストタスク,pretext task,downstream task,auxiliary task,target task,下流タスク,補助タスク,ターゲットタスク
+11,自己教示学習,self-taught learning,self-supervised learning,self-training,unsupervised learning,自己教師学習,自己訓練,教師なし学習
+11,対照表現学習,contrastive representation learning,metric learning,disentangled representation learning,adversarial representation learning,距離学習,分離表現学習,敵対的表現学習
+11,MoCo,Momentum Contrast,Simple Contrastive Learning,Contrastive Predictive Coding,Memory Bank,SimCLR,BYOL,SwAV
+11,ノイズ対照学習,noise contrastive learning,negative sampling,contrastive divergence,denoising autoencoder,負例サンプリング,対照発散法,ノイズ除去オートエンコーダ
+11,射影子,projector,predictor,encoder,classifier,予測子,エンコーダ,分類器
+11,BYOL,bootstrap your own latent,momentum contrast,simple contrastive learning,swapping assignments between views,MoCo,SimCLR,SwAV
+11,予測子,predictor,projector,encoder,discriminator,射影子,エンコーダ,識別器
+11,マルチタスク学習,multi-task learning,transfer learning,multi-label classification,meta-learning,転移学習,多ラベル分類,メタ学習
+11,ハードシェアリング,hard sharing,soft sharing,weight sharing,cross-stitch network,ソフトシェアリング,重み共有,クロススティッチネットワーク
+11,ソフトシェアリング,soft sharing,hard sharing,weight sharing,knowledge distillation,ハードシェアリング,重み共有,知識蒸留
+11,ドメイン適用,domain adaptation,domain generalization,domain shift,transfer learning,ドメイン汎化,ドメインシフト,転移学習
+11,ドメイン汎化,domain generalization,domain adaptation,zero-shot learning,covariate shift,ドメイン適用,ゼロショット学習,共変量シフト
+11,教師なしドメイン適用,unsupervised domain adaptation,supervised domain adaptation,semi-supervised domain adaptation,domain generalization,教師ありドメイン適用,半教師ありドメイン適用,ドメイン汎化
+11,ドメインシフト,domain shift,domain adaptation,concept drift,domain generalization,ドメイン適用,コンセプトドリフト,ドメイン汎化
+11,コンセプトドリフト,concept drift,domain shift,covariate shift,catastrophic forgetting,ドメインシフト,共変量シフト,破滅的忘却
+11,データセットシフト,dataset shift,concept drift,data leakage,class imbalance,コンセプトドリフト,データリーク,クラス不均衡
+11,実コンセプトドリフト,real concept drift,virtual concept drift,covariate shift,label shift,仮想コンセプトドリフト,共変量シフト,ラベルシフト
+11,仮想コンセプトドリフト,virtual concept drift,real concept drift,concept evolution,catastrophic forgetting,実コンセプトドリフト,コンセプト進化,破滅的忘却
+11,少数事例学習,few-shot learning,zero-shot learning,meta-learning,semi-supervised learning,ゼロショット学習,メタ学習,半教師あり学習
+11,ゼロショット学習,zero-shot learning,few-shot learning,transfer learning,unsupervised learning,少数事例学習,転移学習,教師なし学習
+11,能動学習,active learning,reinforcement learning,online learning,semi-supervised learning,強化学習,オンライン学習,半教師あり学習
+11,取得関数,acquisition function,loss function,activation function,objective function,損失関数,活性化関数,目的関数
+11,モデルに依存しない,model-agnostic,task-agnostic,domain-agnostic,model-specific,タスクに依存しない,ドメインに依存しない,モデルに特化した
